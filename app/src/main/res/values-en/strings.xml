@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab 1 Mobile</string>
+
+    <string name="profile_name">Bekmansurova Adelina</string>
+    <string name="profile_title">B23–191–2</string>
+
+    <string name="phone_label">Phone</string>
+    <string name="phone_number">+7 (901) 866 75 90</string>
+    <string name="telegram_label">Telegram</string>
+    <string name="telegram_handle">\@solo</string>
+    <string name="email_label">Email</string>
+    <string name="email_address">kallare357@gmail.com</string>
+
+    <string name="logo_cd">App logo</string>
+    <string name="phone_cd">Phone icon</string>
+    <string name="share_cd">Share icon</string>
+    <string name="email_cd">Email icon</string>
+</resources>
